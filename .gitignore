@@ -1,0 +1,24 @@
+# Trae IDE
+.trae/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.dylib
+*.dll
+
+# Compiled Object files
+*.o
+*.obj
+
+# Editor directories and files
+.vscode/
+.idea/
+.DS_Store
+*.sw?
+
+# OS generated files
+Thumbs.db
+node_modules
